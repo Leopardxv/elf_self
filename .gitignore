@@ -1,0 +1,29 @@
+# Python and Node build output
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+*.log
+
+# Runtime state, models, datasets, and generated artifacts
+runtime/
+.tooling/
+.cache/
+custom_knowledge/
+knowledge.json
+*.rknn
+*.onnx
+*.pt
+*.tar.bz2
+
+# Local credentials and machine-specific backups
+.secrets/
+*.pem
+*.key
+*.before*
+*.backup
+*.compact-backup
+
+# Local editor and OS state
+.DS_Store
+Thumbs.db
